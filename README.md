@@ -1289,6 +1289,11 @@ For the example's loopback hosts (`localhost`, `127.0.0.1`, and `::1`),
 to require certificate validation. Other applications using `Q1Connection`
 configure certificate trust explicitly.
 
+### Vector search with PostgreSQL
+
+[VectorExample](Examples/VectorExample/README.md) shows how to store pgvector
+embeddings and rank results by cosine distance with Q1ORM.
+
 ---
 
 # 🧱 Complete Minimal Example

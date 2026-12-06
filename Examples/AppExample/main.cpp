@@ -252,7 +252,6 @@ public:
         entity.HasKey<&City::id>().ValueGeneratedOnAdd();
         entity.Property<&City::name>().IsRequired();
         entity.Property<&City::country_id>();
-
         entity.HasOne<Country>()
             .WithMany()
             .HasForeignKey<&City::country_id>()

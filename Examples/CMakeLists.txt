@@ -3,4 +3,5 @@ project(Examples)
 
 add_subdirectory(TestExample)
 add_subdirectory(AppExample)
+add_subdirectory(VectorExample)
 

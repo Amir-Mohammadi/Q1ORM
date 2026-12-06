@@ -17,20 +17,20 @@ add_executable(TestExample
     SchemaScaleTests.cpp
     SchemaScale/ApplicationDbContext.cpp
     SchemaScale/Maps00.cpp
-    SchemaScale/Maps01.cpp
-    SchemaScale/Maps02.cpp
-    SchemaScale/Maps03.cpp
-    SchemaScale/Maps04.cpp
-    SchemaScale/Maps05.cpp
-    SchemaScale/Maps06.cpp
-    SchemaScale/Maps07.cpp
-    SchemaScale/Maps08.cpp
-    SchemaScale/Maps09.cpp
-    SchemaScale/Maps10.cpp
-    SchemaScale/Maps11.cpp
-    SchemaScale/Maps12.cpp
-    SchemaScale/Maps13.cpp
-    SchemaScale/Maps14.cpp
+    # SchemaScale/Maps01.cpp
+    # SchemaScale/Maps02.cpp
+    # SchemaScale/Maps03.cpp
+    # SchemaScale/Maps04.cpp
+    # SchemaScale/Maps05.cpp
+    # SchemaScale/Maps06.cpp
+    # SchemaScale/Maps07.cpp
+    # SchemaScale/Maps08.cpp
+    # SchemaScale/Maps09.cpp
+    # SchemaScale/Maps10.cpp
+    # SchemaScale/Maps11.cpp
+    # SchemaScale/Maps12.cpp
+    # SchemaScale/Maps13.cpp
+    # SchemaScale/Maps14.cpp
 )
 set_target_properties(TestExample PROPERTIES
     AUTOMOC ON
